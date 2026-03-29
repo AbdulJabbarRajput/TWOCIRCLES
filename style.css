@@ -1,0 +1,7 @@
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid black; /* Adds a thin black outline */
+  background-color: transparent; /* Makes the inside clear */
+}
